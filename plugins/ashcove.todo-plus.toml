@@ -3,7 +3,7 @@ owner_id = 37875420
 repository_id = 1517872479
 path = "plugins/todo-plus"
 version = "0.3.0"
-commit = "819919c7fa4e051a9557818fd974dbc80199e7ae"
+commit = "483fbff342d4b3e50014bf4be2f8a52c8d0a7208"
 
 [[authors]]
 name = "AshCove"
