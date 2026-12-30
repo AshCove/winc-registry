@@ -812,11 +812,11 @@
         "en-US": "Fast FIM inline code completion with cross-file context.",
         "zh-CN": "轻量高速的 FIM 行内代码补全插件，支持跨文件上下文。"
       },
-      "detailSha256": "5a54f749b6a0c1fe1eff9f06633577f121ef500ad125153ea40fbcc203b4aad8",
+      "detailSha256": "69a7db9a71ebf8174e5a3d0f1d784731d8ecf9bf0e1f2ccdf724dbde0648e2f5",
       "download": {
-        "filesSha256": "eef61bf9bcfde0844b4706d628d948678ba6933d42e2a38847d453fb9bb86402",
+        "filesSha256": "788c103acfe928156fb290285fcaf35477ad8ce28dd045d9879443779338d4aa",
         "type": "github-archive",
-        "url": "https://codeload.github.com/hyj0824/ghost-tab/zip/23fe513286d108797ed05425a4d3195f9dbf881c"
+        "url": "https://codeload.github.com/hyj0824/ghost-tab/zip/004010cb215212d899683c7b45311fbd9a4e4f25"
       },
       "id": "hyj0824.ghost-tab",
       "kind": "code",
@@ -834,10 +834,10 @@
         "linux",
         "windows"
       ],
-      "registrationSha256": "acca3db21c1db2cd0c115b0fc890990a415c9cd9b492dc26b02a045f5f8d3bd0",
+      "registrationSha256": "f646509b3488d8f6a75833f803e4cd62d8f38420c5047d4a654c9e18811565e7",
       "source": {
-        "commit": "23fe513286d108797ed05425a4d3195f9dbf881c",
-        "committedAt": "2026-12-28T09:04:14Z",
+        "commit": "004010cb215212d899683c7b45311fbd9a4e4f25",
+        "committedAt": "2026-12-30T13:38:53Z",
         "official": false,
         "ownerId": "50772730",
         "path": "plugins/ghost-tab",
@@ -845,7 +845,7 @@
         "url": "https://github.com/hyj0824/ghost-tab"
       },
       "status": "active",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "winc": ">=0.4.0"
     },
     {
@@ -1039,11 +1039,11 @@
         "en-US": "Create a herdr-core (hc) background session for the current folder and attach to it in one click. The session is named after the folder (invalid characters are cleaned up), an existing live session is re-entered, and after detaching you can take over from phone or desktop.",
         "zh-CN": "一键为当前文件夹创建 herdr-core（hc）后台 session 并进入：session 名用文件夹名（自动去掉不合法字符），已有同名 session 直接进入，分离后手机和电脑都能接管。"
       },
-      "detailSha256": "152b265a15c3c3d200ab25a4511ae453cc148358b1d77c00a689f6ffeec1d9ae",
+      "detailSha256": "27200bb0debbc6f1134aa1da503d8b4ec126df38a20dbfdd1c1a74ae4279e7e3",
       "download": {
-        "filesSha256": "f3b887809fcebae93e81c10af4a4890e15a8427206f24ba2359d46948c5630b6",
+        "filesSha256": "1306213f228711b12a5156ffa84360ee3e8312cf527c9098e823bfb5ba4d1b5f",
         "type": "github-archive",
-        "url": "https://codeload.github.com/issakk/winc-quick-hc/zip/8114ecf30df6719b2efdee2f30677ae0176e6317"
+        "url": "https://codeload.github.com/issakk/winc-quick-hc/zip/2ac69a9d1d5dabb3f3930340cd80ad0d40ab5af2"
       },
       "id": "issakk.quick-hc",
       "kind": "code",
@@ -1056,10 +1056,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "ceaf130a8f66c4696eb49e973de6d440e68dd3daf0f67659b59f71430755e91c",
+      "registrationSha256": "7ecbd2f7f3d37e2dfeb85bd0637e050473bb973e4e16dcb882f0ce4af1057ed4",
       "source": {
-        "commit": "8114ecf30df6719b2efdee2f30677ae0176e6317",
-        "committedAt": "2026-12-30T11:50:34+08:00",
+        "commit": "2ac69a9d1d5dabb3f3930340cd80ad0d40ab5af2",
+        "committedAt": "2026-12-30T19:09:08+08:00",
         "official": false,
         "ownerId": "9296623",
         "path": "plugins/quick-hc",
@@ -1067,7 +1067,48 @@
         "url": "https://github.com/issakk/winc-quick-hc"
       },
       "status": "active",
-      "version": "0.2.0",
+      "version": "0.2.1",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
+        "ai",
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "Paste the selected code, a file reference, or the current file path into the current terminal without pressing Enter, as an input draft for Pi or another coding agent running there.",
+        "zh-CN": "把选中的代码、文件引用或当前文件路径粘贴到当前终端（不回车），方便发给终端里运行的 Pi 等编码代理当输入草稿。"
+      },
+      "detailSha256": "8afddc7b981eabbc9e5bd087ad45fc09e4cb7f2b4c4a67e27a4de887f0fb722e",
+      "download": {
+        "filesSha256": "8cd7783f3dbb6eb0aba8c2f8f08182e7b1a6bdc0903f979c64fa3f9eca547d8c",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/issakk/winc-send-to-terminal/zip/4d525c314a710b24e010fde8160cf6fbf740d249"
+      },
+      "id": "issakk.send-to-terminal",
+      "kind": "code",
+      "names": {
+        "en-US": "Send to Terminal",
+        "zh-CN": "发送到终端"
+      },
+      "permissions": [
+        "file",
+        "process",
+        "terminals"
+      ],
+      "platforms": [],
+      "registrationSha256": "d7cd3430002683cc77ee866486502a17cd4bb50ed0d2fffd9dc7b115bebfe4c4",
+      "source": {
+        "commit": "4d525c314a710b24e010fde8160cf6fbf740d249",
+        "committedAt": "2026-12-30T19:32:17+08:00",
+        "official": false,
+        "ownerId": "9296623",
+        "path": "plugins/send-to-terminal",
+        "repositoryId": "1516019209",
+        "url": "https://github.com/issakk/winc-send-to-terminal"
+      },
+      "status": "active",
+      "version": "0.3.0",
       "winc": ">=0.4.0"
     },
     {
@@ -1916,6 +1957,43 @@
     },
     {
       "categories": [
+        "languages",
+        "snippets"
+      ],
+      "descriptions": {
+        "en-US": "Fennel language support: syntax highlighting, snippets, and LSP integration via fennel-language-server."
+      },
+      "detailSha256": "5ff5a292ac4dedf354ebb4f11d429006a43e6fa22ab2b304aad96e2a559156c8",
+      "download": {
+        "filesSha256": "c54c06160c5340b9e2b03299bb121554c5aed465d996a9ad55ad43284c4b350b",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/reflog/fennel-winc/zip/dcf5abb73feee4204bd493ee3b247046194de6f7"
+      },
+      "id": "reflog.fennel",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Fennel"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "fd7355522acfecb578f7f440081841f6fd82ed2e84e10a18e206d8b3f1c880d6",
+      "source": {
+        "commit": "dcf5abb73feee4204bd493ee3b247046194de6f7",
+        "committedAt": "2026-12-30T16:02:58+01:00",
+        "official": false,
+        "ownerId": "109876",
+        "path": "plugins/fennel",
+        "repositoryId": "1518247310",
+        "url": "https://github.com/reflog/fennel-winc"
+      },
+      "status": "active",
+      "version": "0.1.0",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
         "viewers"
       ],
       "descriptions": {
@@ -2105,11 +2183,11 @@
         "zh-CN": "在 Discord 状态中显示正在编辑的文件、项目和 Git 仓库。",
         "zh-Hant": "在 Discord 狀態中顯示正在編輯的檔案、專案和 Git 儲存庫。"
       },
-      "detailSha256": "1d4bd7ec64977811de43246b0f2a4383310f62c737294bb064d78a1e3a67b68b",
+      "detailSha256": "3b1e7ec14f6d87d5e890b88497c71760de9b2ec5209ca609345d20e8f7d49536",
       "download": {
-        "filesSha256": "c750b9b00da47cc1d29934b67426ce1961151cd233b83999889d3a5d3e2c24ca",
+        "filesSha256": "1054c4030fd6dab784f7abaef2491ea48f5ae8bd72e93ef70c798de552504371",
         "type": "github-archive",
-        "url": "https://codeload.github.com/ShangYi7/winc-discord-presence-plugin/zip/c57cfcb4ae0a184e2d37de12e472589151c16b5a"
+        "url": "https://codeload.github.com/ShangYi7/winc-discord-presence-plugin/zip/89198158253f698c247cdf9c92b26d39c250498b"
       },
       "id": "shangyi7.discord-presence",
       "kind": "code",
@@ -2123,10 +2201,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "90a797124eec5315b0c3f53c7ff8d9aca22bf6f11195b7cc74dceaefb9bedec0",
+      "registrationSha256": "d9b30e46969a48f53aa2523f44b53127fdb2a18aac1572b0a7a68206b32d99e4",
       "source": {
-        "commit": "c57cfcb4ae0a184e2d37de12e472589151c16b5a",
-        "committedAt": "2026-12-29T22:34:00+08:00",
+        "commit": "89198158253f698c247cdf9c92b26d39c250498b",
+        "committedAt": "2026-12-30T20:10:30+08:00",
         "official": false,
         "ownerId": "130765315",
         "path": "plugins/discord-presence",
@@ -2134,7 +2212,7 @@
         "url": "https://github.com/ShangYi7/winc-discord-presence-plugin"
       },
       "status": "active",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "winc": ">=0.4.0"
     },
     {
@@ -4575,11 +4653,11 @@
         "en-US": "Save local and SSH project folders, browse them by group and tag, and open them quickly in a new or the current window.",
         "zh-CN": "保存本地和 SSH 项目目录，按分组和标签查看，并在新窗口或当前窗口中快速打开。"
       },
-      "detailSha256": "76e5fd5bccdbc09b8c1b6df5c1f6143bceb81da5a8db02e5bf087ea70a6ddebe",
+      "detailSha256": "1a91a74aa06fdb997f3d6886397390de792ea6a17f05330183262640d79dc719",
       "download": {
-        "filesSha256": "935240a40f37c3470a39ea16631f1035c6d39562793a6e7b61b980e03bc2b1d3",
+        "filesSha256": "30d6e8bffac840f0a21246e4e675118dd8044ecf1266186a8d4acd840420f1b0",
         "type": "github-archive",
-        "url": "https://codeload.github.com/ZhengqiaoWang/winc-projects-manager/zip/a9f110c49791eb00c77a914340a99b0409138a3f"
+        "url": "https://codeload.github.com/ZhengqiaoWang/winc-projects-manager/zip/e4c85671bb74a78a9fe9dcb9d6a4cbe92d29ad6d"
       },
       "id": "zhengqiaowang.winc-projects-manager",
       "kind": "code",
@@ -4594,12 +4672,13 @@
       ],
       "platforms": [
         "windows",
-        "linux"
+        "linux",
+        "macos"
       ],
-      "registrationSha256": "f9f682a440ac7d626b6a57fd911d227d7a5d4432f78b51a1718907cb7d975f6b",
+      "registrationSha256": "3f6b7ff8bd6d862dd62912ba3d885ac2e5015d8eeb61b8b4709cd2e36b6dd717",
       "source": {
-        "commit": "a9f110c49791eb00c77a914340a99b0409138a3f",
-        "committedAt": "2026-12-29T08:42:15+08:00",
+        "commit": "e4c85671bb74a78a9fe9dcb9d6a4cbe92d29ad6d",
+        "committedAt": "2026-12-30T18:08:15+08:00",
         "official": false,
         "ownerId": "44991006",
         "path": "plugins/winc-projects-manager",
@@ -4607,7 +4686,7 @@
         "url": "https://github.com/ZhengqiaoWang/winc-projects-manager"
       },
       "status": "active",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "winc": ">=0.4.0"
     },
     {
@@ -4653,8 +4732,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-30T10:07:01+00:00",
-  "registryCommit": "16b1139318079815cc952f5c348441a9effc6506",
+  "publishedAt": "2026-12-30T15:20:56+00:00",
+  "registryCommit": "de572ae0eb651a49fd522a2a880d552cb35c8a9e",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
