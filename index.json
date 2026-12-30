@@ -4611,6 +4611,49 @@
     },
     {
       "categories": [
+        "viewers"
+      ],
+      "descriptions": {
+        "en-US": "Live preview for .puml files: render PlantUML diagrams next to the source while you edit",
+        "zh-CN": "在 winc 中实时预览 .puml 文件：编辑源码时在旁边显示 PlantUML 渲染图"
+      },
+      "detailSha256": "11ecf64654d14733eeb54168b7de461818b1ecc1d7dd58cc5ceb10e80b396704",
+      "download": {
+        "filesSha256": "744f961ce5401e3a2cd9396d37a0c460794c025b96ed2999612871c6bba3fcfd",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/yefcion/winc-puml/zip/5d8dd3a4a22b02dc4292a7fcef4d27d3add81522"
+      },
+      "id": "yefcion.puml-preview",
+      "kind": "code",
+      "names": {
+        "en-US": "PlantUML Preview",
+        "zh-CN": "PlantUML 预览"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "registrationSha256": "82a4217bdd8b2ad77992b79f28695e1f85aad3eaff3fce2af17b25fae300f4ef",
+      "source": {
+        "commit": "5d8dd3a4a22b02dc4292a7fcef4d27d3add81522",
+        "committedAt": "2026-12-30T18:15:07+08:00",
+        "official": false,
+        "ownerId": "31892364",
+        "path": "plugins/puml-preview",
+        "repositoryId": "1517622594",
+        "url": "https://github.com/yefcion/winc-puml"
+      },
+      "status": "active",
+      "version": "0.3.1",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
         "languages"
       ],
       "descriptions": {
@@ -4732,8 +4775,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-30T15:20:56+00:00",
-  "registryCommit": "de572ae0eb651a49fd522a2a880d552cb35c8a9e",
+  "publishedAt": "2026-12-30T15:22:00+00:00",
+  "registryCommit": "8fe2442a2ea6babb268b95786f00d8603bfd620e",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
