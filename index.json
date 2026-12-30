@@ -1956,6 +1956,41 @@
       "winc": ">=0.3.601"
     },
     {
+      "descriptions": {
+        "en-US": "Package, debug, and generate LuaLS API definitions for Factorio mods.",
+        "zh-CN": "提供 Factorio Mod 一键打包、更新日志日期、离线 API 类型生成与 2.1+ 原生断点调试。"
+      },
+      "detailSha256": "fad471cda4b47377729c10678a380e064eaf561fdf8621840581679c6121cfdc",
+      "download": {
+        "filesSha256": "0820095b17344787b94f400efbf34575488daf99ac2aa8e6cb102fcbb6e9752e",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/pcz98/winc-factorio/zip/00f39d30a893835ecb8f9ae0b3bd100d283fbb92"
+      },
+      "id": "pcz.factorio",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Factorio Mod Kit",
+        "zh-CN": "异星工厂Mod开发套件"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "49c2af59d5b6cd4af9e1117874e45b33cab2d01536fcb6217804676093bec635",
+      "source": {
+        "commit": "00f39d30a893835ecb8f9ae0b3bd100d283fbb92",
+        "committedAt": "2026-12-30T23:56:03+08:00",
+        "official": false,
+        "ownerId": "64082994",
+        "path": "plugins/factorio",
+        "repositoryId": "1508392568",
+        "url": "https://github.com/pcz98/winc-factorio"
+      },
+      "status": "active",
+      "version": "1.0.0",
+      "winc": ">=0.3.1030"
+    },
+    {
       "categories": [
         "languages",
         "snippets"
@@ -4775,8 +4810,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-30T16:35:39+00:00",
-  "registryCommit": "ce1e0f971e0d70d45d3821a3905cb06c396721c9",
+  "publishedAt": "2026-12-30T17:10:56+00:00",
+  "registryCommit": "729ed550aa658ab08e21692b3f2000ebca088421",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
