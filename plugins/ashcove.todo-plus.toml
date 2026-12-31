@@ -1,0 +1,10 @@
+repository = "AshCove/winc-todo-plus"
+owner_id = 37875420
+repository_id = 1517872479
+path = "plugins/todo-plus"
+version = "0.3.1"
+commit = "7131ca63527717c5de294ec9e56000935779bbae"
+
+[[authors]]
+name = "AshCove"
+github = "AshCove"
