@@ -203,6 +203,47 @@
         "tools"
       ],
       "descriptions": {
+        "en-US": "Plain-text .todo task manager with Alt+S timekeeping, Archive, priority sorting, Doing/Critical/Files/Code sidebar, and multi-project overview.",
+        "zh-CN": "纯文本 .todo 任务管理插件：支持 Alt+S 开始计时、一键归档、优先级排序、Doing/Critical/Files/Code 四栏侧边栏与跨项目总览页。"
+      },
+      "detailSha256": "493669639433b1dbe493c4574c2c539bf6c5574f5d695fe63dcac1b7528fc05d",
+      "download": {
+        "filesSha256": "13f8aac3c388c11d43ff2fa49c249554a50103087bfd10ee4f34bbe9be5ea37d",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/AshCove/winc-todo-plus/zip/7131ca63527717c5de294ec9e56000935779bbae"
+      },
+      "id": "ashcove.todo-plus",
+      "kind": "code",
+      "names": {
+        "en-US": "Todo++",
+        "zh-CN": "Todo++"
+      },
+      "permissions": [
+        "edit",
+        "file",
+        "process",
+        "projects"
+      ],
+      "platforms": [],
+      "registrationSha256": "dfd752e440f5fd06d1084f6adb18b704ab7d85a3dfe99f5c5899113d305a6153",
+      "source": {
+        "commit": "7131ca63527717c5de294ec9e56000935779bbae",
+        "committedAt": "2026-12-31T08:29:22+08:00",
+        "official": false,
+        "ownerId": "37875420",
+        "path": "plugins/todo-plus",
+        "repositoryId": "1517872479",
+        "url": "https://github.com/AshCove/winc-todo-plus"
+      },
+      "status": "active",
+      "version": "0.3.1",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "descriptions": {
         "en-US": "Sync Winc user settings and installed plugin files using a WebDAV snapshot.",
         "zh-CN": "通过 WebDAV 快照在设备间同步 Winc 用户配置和已安装插件文件。",
         "zh-Hant": "透過 WebDAV 快照在裝置間同步 Winc 使用者設定和已安裝外掛檔案。"
@@ -4852,8 +4893,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-31T01:49:00+00:00",
-  "registryCommit": "b8b28196a5a3210d9c1c366083b821c5c8e5a4b8",
+  "publishedAt": "2026-12-31T01:49:55+00:00",
+  "registryCommit": "562df4861e35869b285fde87d85cea3b2c9474ba",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
