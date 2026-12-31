@@ -273,15 +273,18 @@
       "winc": ">=0.3.978"
     },
     {
+      "categories": [
+        "themes"
+      ],
       "descriptions": {
         "en-US": "Shows Material-style file icons by name and extension in the file tree, tabs and search results.",
         "zh-CN": "根据文件名和扩展名，在文件树、标签页和搜索结果中显示 Material 风格的文件图标。"
       },
-      "detailSha256": "e4fcfdcf147384985f28865cf5782ed7fd445cb5805326f13ab96360163dc8ae",
+      "detailSha256": "fc3bcf9f927cbeeae394dc818e3b685b8dd6a28cd1a2da9f621c24c9e8e7149a",
       "download": {
-        "filesSha256": "ff6b33de4523e06c90db9361d912ddacdb54a7d0932ad7306343305133bfb43f",
+        "filesSha256": "e0319c6ebd4015542ac10898ee060e6467b0f20a68720c6030dea449bcd1306b",
         "type": "github-archive",
-        "url": "https://codeload.github.com/chinring7/winc-material-icon-theme/zip/409327da089bd97ef85883c0c89565b0cbdd2784"
+        "url": "https://codeload.github.com/chinring7/winc-material-icon-theme/zip/963fb0028541bfd10ac6165f9eb4e55c1b50edab"
       },
       "id": "chinring7.winc-material-icon-theme",
       "kind": "declarative",
@@ -291,10 +294,10 @@
       },
       "permissions": [],
       "platforms": [],
-      "registrationSha256": "a700a712094fc13e90af5813a9114385afa5faa21b381cc983573bb98b8cf362",
+      "registrationSha256": "c9096a0c54ffcf9aea9a95317c361f8d437dc84cd14681d35b7f4487481eb84f",
       "source": {
-        "commit": "409327da089bd97ef85883c0c89565b0cbdd2784",
-        "committedAt": "2026-12-28T16:21:46+08:00",
+        "commit": "963fb0028541bfd10ac6165f9eb4e55c1b50edab",
+        "committedAt": "2026-12-31T08:46:20+08:00",
         "official": false,
         "ownerId": "160372878",
         "path": "plugins/winc-material-icon-theme",
@@ -302,7 +305,7 @@
         "url": "https://github.com/chinring7/winc-material-icon-theme"
       },
       "status": "active",
-      "version": "0.1.0",
+      "version": "1.0.1",
       "winc": ">=0.4.0"
     },
     {
@@ -1039,11 +1042,11 @@
         "en-US": "Create a herdr-core (hc) background session for the current folder and attach to it in one click. The session is named after the folder (invalid characters are cleaned up), an existing live session is re-entered, and after detaching you can take over from phone or desktop.",
         "zh-CN": "一键为当前文件夹创建 herdr-core（hc）后台 session 并进入：session 名用文件夹名（自动去掉不合法字符），已有同名 session 直接进入，分离后手机和电脑都能接管。"
       },
-      "detailSha256": "27200bb0debbc6f1134aa1da503d8b4ec126df38a20dbfdd1c1a74ae4279e7e3",
+      "detailSha256": "498bba1e279abfc5cb320b53ee54f23d87b4edadfbedcf2c1d275b7a7ced726a",
       "download": {
-        "filesSha256": "1306213f228711b12a5156ffa84360ee3e8312cf527c9098e823bfb5ba4d1b5f",
+        "filesSha256": "95106b146ea0f05052c7a8e2bbb2949efffe7c599d888d3e3ad9d6e49c77a9e7",
         "type": "github-archive",
-        "url": "https://codeload.github.com/issakk/winc-quick-hc/zip/2ac69a9d1d5dabb3f3930340cd80ad0d40ab5af2"
+        "url": "https://codeload.github.com/issakk/winc-quick-hc/zip/6a51bd7610f0feee0da60d6f7bf64ecb619eb963"
       },
       "id": "issakk.quick-hc",
       "kind": "code",
@@ -1056,10 +1059,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "7ecbd2f7f3d37e2dfeb85bd0637e050473bb973e4e16dcb882f0ce4af1057ed4",
+      "registrationSha256": "a084e9735af7f1529bc8faef0e531b68870fc79dc7cef6de5b7268a5223807d1",
       "source": {
-        "commit": "2ac69a9d1d5dabb3f3930340cd80ad0d40ab5af2",
-        "committedAt": "2026-12-30T19:09:08+08:00",
+        "commit": "6a51bd7610f0feee0da60d6f7bf64ecb619eb963",
+        "committedAt": "2026-12-31T01:07:21+08:00",
         "official": false,
         "ownerId": "9296623",
         "path": "plugins/quick-hc",
@@ -1067,7 +1070,7 @@
         "url": "https://github.com/issakk/winc-quick-hc"
       },
       "status": "active",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "winc": ">=0.4.0"
     },
     {
@@ -1079,11 +1082,11 @@
         "en-US": "Paste the selected code, a file reference, or the current file path into the current terminal without pressing Enter, as an input draft for Pi or another coding agent running there.",
         "zh-CN": "把选中的代码、文件引用或当前文件路径粘贴到当前终端（不回车），方便发给终端里运行的 Pi 等编码代理当输入草稿。"
       },
-      "detailSha256": "8afddc7b981eabbc9e5bd087ad45fc09e4cb7f2b4c4a67e27a4de887f0fb722e",
+      "detailSha256": "2b4e630a3ca9e03d32ee1270cd2c38ed9bb087f36790e02e24352340368af474",
       "download": {
-        "filesSha256": "8cd7783f3dbb6eb0aba8c2f8f08182e7b1a6bdc0903f979c64fa3f9eca547d8c",
+        "filesSha256": "0b603c1d23090e0a464d2c8268a3981ce45a69936d50d58ed817a3954746d6d1",
         "type": "github-archive",
-        "url": "https://codeload.github.com/issakk/winc-send-to-terminal/zip/4d525c314a710b24e010fde8160cf6fbf740d249"
+        "url": "https://codeload.github.com/issakk/winc-send-to-terminal/zip/7fc06325495485cbe011d3634832a700716d8b87"
       },
       "id": "issakk.send-to-terminal",
       "kind": "code",
@@ -1097,10 +1100,10 @@
         "terminals"
       ],
       "platforms": [],
-      "registrationSha256": "d7cd3430002683cc77ee866486502a17cd4bb50ed0d2fffd9dc7b115bebfe4c4",
+      "registrationSha256": "058411154bada13567c25969a228c2d15867ddad4c7e9833f5cdce9fb31cd72c",
       "source": {
-        "commit": "4d525c314a710b24e010fde8160cf6fbf740d249",
-        "committedAt": "2026-12-30T19:32:17+08:00",
+        "commit": "7fc06325495485cbe011d3634832a700716d8b87",
+        "committedAt": "2026-12-31T01:07:12+08:00",
         "official": false,
         "ownerId": "9296623",
         "path": "plugins/send-to-terminal",
@@ -1108,7 +1111,7 @@
         "url": "https://github.com/issakk/winc-send-to-terminal"
       },
       "status": "active",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "winc": ">=0.4.0"
     },
     {
@@ -4575,11 +4578,11 @@
         "en-US": "A Python Qt development toolbox for Winc on Windows. Use the selected PySide2 or PySide6 environment to compile UI and QRC files on save, build Qt files in batches, edit forms in Qt Designer with save synchronization, preview forms live, generate form templates, and extract, update, compile, or edit Qt translations in Linguist.",
         "zh-CN": "面向 Windows 的 Winc Python Qt 开发工具箱。支持 PySide2/PySide6 环境选择、UI 与 QRC 自动编译、项目批量编译、Qt Designer 编辑与保存联动、实时界面预览、界面模板生成，以及 Qt 翻译提取、更新、编译和 Linguist 编辑。"
       },
-      "detailSha256": "fc546024b16ebf4a2b1236dde004c1edd1e519c3521bada805f49f06facc6287",
+      "detailSha256": "d9a1659201ba9dc529674352ed7d13eb861179d8354bf3bd50aeaa0e131188a2",
       "download": {
-        "filesSha256": "03c92b7769e62bbf199dfa5fdbea59e86e07fd0c5d78635096041f529c2fcd06",
+        "filesSha256": "121bd6c680cd3cd013757fa3d2cd6a533100284e9b231f11b2d2dc564826c772",
         "type": "github-archive",
-        "url": "https://codeload.github.com/xuqiang1015/winc-py-qt-plugin/zip/338d83773039ca07ad18905bc4fb4fa07465c987"
+        "url": "https://codeload.github.com/xuqiang1015/winc-py-qt-plugin/zip/d62d6a020d1f34ad7e851fba950ef16198c2155c"
       },
       "id": "xuqiang1015.py-qt-plugin",
       "kind": "declarative",
@@ -4593,10 +4596,10 @@
       "platforms": [
         "windows"
       ],
-      "registrationSha256": "1727daecf2b234e39552d88cfd6108c513bf1c0ec65b7b930c4bc92feeaf6d14",
+      "registrationSha256": "8b09f311de5ed5e82ebaa2273c1cdd9b3e21cc4ce3b104694593f1c8476edb9b",
       "source": {
-        "commit": "338d83773039ca07ad18905bc4fb4fa07465c987",
-        "committedAt": "2026-12-30T14:05:05+08:00",
+        "commit": "d62d6a020d1f34ad7e851fba950ef16198c2155c",
+        "committedAt": "2026-12-31T08:45:27+08:00",
         "official": false,
         "ownerId": "2232517",
         "path": "plugins/py-qt-plugin",
@@ -4604,7 +4607,7 @@
         "url": "https://github.com/xuqiang1015/winc-py-qt-plugin"
       },
       "status": "active",
-      "version": "1.4.5",
+      "version": "1.4.6",
       "winc": ">=0.4.0"
     },
     {
@@ -4810,8 +4813,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-30T17:10:56+00:00",
-  "registryCommit": "729ed550aa658ab08e21692b3f2000ebca088421",
+  "publishedAt": "2026-12-31T01:44:14+00:00",
+  "registryCommit": "a01ef47ecaa32f35b05fe431e6327a5b05cb3674",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
