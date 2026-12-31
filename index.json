@@ -2036,6 +2036,47 @@
     },
     {
       "categories": [
+        "databases",
+        "viewers"
+      ],
+      "descriptions": {
+        "en-US": "Hover over SelectDB tables to see columns, types and comments. Click a line-end action to preview rows. Also query MySQL, MariaDB, PostgreSQL and SQLite read-only.",
+        "zh-CN": "悬停 SelectDB 表名查看字段、类型和注释，点击行尾预览数据。也支持只读查询 MySQL、MariaDB、PostgreSQL 和 SQLite。"
+      },
+      "detailSha256": "6ffa8163f3b43814577dea2f7c3a149a78d366b9898724c2e2e9adbbea81199a",
+      "download": {
+        "filesSha256": "8eeffdc36aa37e69dd8afbb7edf24bbe3c967ad25ffa308355bb5b1177b92b76",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/POCO1010/sqlquay-winc/zip/2fe5019fdea40d2b2073a4c5a177afca709eb76e"
+      },
+      "id": "poco1010.sqlquay",
+      "kind": "code",
+      "names": {
+        "en-US": "SQLQuay for Winc",
+        "zh-CN": "SQLQuay for Winc"
+      },
+      "permissions": [
+        "commands",
+        "file",
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "f80aad736e2e8eac1e0801e4565d08022b5478992839a9f0db9d3ee10f5c97c7",
+      "source": {
+        "commit": "2fe5019fdea40d2b2073a4c5a177afca709eb76e",
+        "committedAt": "2026-12-31T10:18:10+08:00",
+        "official": false,
+        "ownerId": "45227126",
+        "path": "plugins/sqlquay",
+        "repositoryId": "1517743478",
+        "url": "https://github.com/POCO1010/sqlquay-winc"
+      },
+      "status": "active",
+      "version": "0.1.2",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
         "languages",
         "snippets"
       ],
@@ -4893,8 +4934,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-31T02:57:46+00:00",
-  "registryCommit": "ce1f3255a568e07dd1730c456b3fa9f64768f65a",
+  "publishedAt": "2026-12-31T02:59:38+00:00",
+  "registryCommit": "e19d264eefb7a6071c182b50cb2ae1087bb9cf5b",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
