@@ -203,14 +203,14 @@
         "tools"
       ],
       "descriptions": {
-        "en-US": "Plain-text .todo task manager with Alt+S timekeeping, Archive, priority sorting, Doing/Critical/Files/Code sidebar, and multi-project overview.",
-        "zh-CN": "纯文本 .todo 任务管理插件：支持 Alt+S 开始计时、一键归档、优先级排序、Doing/Critical/Files/Code 四栏侧边栏与跨项目总览页。"
+        "en-US": "Plain-text .todo task manager with timekeeping, Archive, priority sorting, Doing/Critical/Files/Code sidebar, and multi-project overview.",
+        "zh-CN": "纯文本 .todo 任务管理插件：支持任务计时、一键归档、优先级排序、Doing/Critical/Files/Code 四栏侧边栏与跨项目总览页。"
       },
-      "detailSha256": "493669639433b1dbe493c4574c2c539bf6c5574f5d695fe63dcac1b7528fc05d",
+      "detailSha256": "9d5f83199212e37cf8cfc34ea38a2611706ee48967852ff8ec4dd162ecb704bd",
       "download": {
-        "filesSha256": "13f8aac3c388c11d43ff2fa49c249554a50103087bfd10ee4f34bbe9be5ea37d",
+        "filesSha256": "8129abf84b870fb986adbb1cf9284d351a953f499a13c7667b48be6317870ea5",
         "type": "github-archive",
-        "url": "https://codeload.github.com/AshCove/winc-todo-plus/zip/7131ca63527717c5de294ec9e56000935779bbae"
+        "url": "https://codeload.github.com/AshCove/winc-todo-plus/zip/901e6d6ca1a40d83fd29c6322322b22d4e609474"
       },
       "id": "ashcove.todo-plus",
       "kind": "code",
@@ -225,10 +225,10 @@
         "projects"
       ],
       "platforms": [],
-      "registrationSha256": "dfd752e440f5fd06d1084f6adb18b704ab7d85a3dfe99f5c5899113d305a6153",
+      "registrationSha256": "eaa9de082b974f20d81483f9aed23f3520e3f82dfb9c8dfbeea09a236c7606f2",
       "source": {
-        "commit": "7131ca63527717c5de294ec9e56000935779bbae",
-        "committedAt": "2026-12-31T08:29:22+08:00",
+        "commit": "901e6d6ca1a40d83fd29c6322322b22d4e609474",
+        "committedAt": "2026-12-31T10:04:47+08:00",
         "official": false,
         "ownerId": "37875420",
         "path": "plugins/todo-plus",
@@ -236,7 +236,7 @@
         "url": "https://github.com/AshCove/winc-todo-plus"
       },
       "status": "active",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "winc": ">=0.4.0"
     },
     {
@@ -1083,11 +1083,11 @@
         "en-US": "Create a herdr-core (hc) background session for the current folder and attach to it in one click. The session is named after the folder (invalid characters are cleaned up), an existing live session is re-entered, and after detaching you can take over from phone or desktop.",
         "zh-CN": "一键为当前文件夹创建 herdr-core（hc）后台 session 并进入：session 名用文件夹名（自动去掉不合法字符），已有同名 session 直接进入，分离后手机和电脑都能接管。"
       },
-      "detailSha256": "498bba1e279abfc5cb320b53ee54f23d87b4edadfbedcf2c1d275b7a7ced726a",
+      "detailSha256": "4d7847f0c18e5c5256cb58eec5f45d65d1dae4695b6778dcf075ab22ed91af17",
       "download": {
-        "filesSha256": "95106b146ea0f05052c7a8e2bbb2949efffe7c599d888d3e3ad9d6e49c77a9e7",
+        "filesSha256": "904bcc58d6a05e70b2952fc465bc278956ba7dbebd17ecea7c3c1840b551076f",
         "type": "github-archive",
-        "url": "https://codeload.github.com/issakk/winc-quick-hc/zip/6a51bd7610f0feee0da60d6f7bf64ecb619eb963"
+        "url": "https://codeload.github.com/issakk/winc-quick-hc/zip/3b72a7ca3a19d786cb7d452cff3af8dfe835198e"
       },
       "id": "issakk.quick-hc",
       "kind": "code",
@@ -1100,10 +1100,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "a084e9735af7f1529bc8faef0e531b68870fc79dc7cef6de5b7268a5223807d1",
+      "registrationSha256": "3079f4338c2f10cfba5298f839518e7e6ff297fd745d1d0d88a355c9f8d42a43",
       "source": {
-        "commit": "6a51bd7610f0feee0da60d6f7bf64ecb619eb963",
-        "committedAt": "2026-12-31T01:07:21+08:00",
+        "commit": "3b72a7ca3a19d786cb7d452cff3af8dfe835198e",
+        "committedAt": "2026-12-31T10:16:21+08:00",
         "official": false,
         "ownerId": "9296623",
         "path": "plugins/quick-hc",
@@ -1111,7 +1111,7 @@
         "url": "https://github.com/issakk/winc-quick-hc"
       },
       "status": "active",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "winc": ">=0.4.0"
     },
     {
@@ -1287,14 +1287,14 @@
     },
     {
       "descriptions": {
-        "en-US": "When the project is hosted on GitHub, open the file page from the file tree and the repository home from the status bar.",
-        "zh-CN": "当项目托管在 GitHub 上时，从文件树打开文件详情页，从状态栏打开仓库主页。"
+        "en-US": "When the project is hosted on GitHub, open the file page or the repository home from the file tree, and the repository home from the status bar.",
+        "zh-CN": "当项目托管在 GitHub 上时，从文件树打开文件详情页或仓库主页，从状态栏打开仓库主页。"
       },
-      "detailSha256": "6b33a2bd3d4294e71c78add8525b3efb01ee91ae141c1b0854f32c3f64a55b13",
+      "detailSha256": "0c0e26eb098a0eee8fae894f9282b61850f717599010bff7d79956cbb8d75d39",
       "download": {
-        "filesSha256": "81d69c67d73c52d31c5b3ba63b526baa18f02860f1591fa82f079a42c7867eaa",
+        "filesSha256": "5a4045ca1b40f804b5722a58911a8abfa25d8391c98c6d4d219ef4bf1e64a599",
         "type": "github-archive",
-        "url": "https://codeload.github.com/jaywcjlove/winc-open-on-github/zip/14f1d27c5f2f44f2ccdefcbfa311e3dc47b92cf5"
+        "url": "https://codeload.github.com/jaywcjlove/winc-open-on-github/zip/3b04ddc72129a0f634f55563c4ede829b10932d6"
       },
       "id": "jaywcjlove.open-on-github",
       "kind": "code",
@@ -1306,10 +1306,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "fc85fd5194c2a21270858d60b3eb978b6a49dfc35eb8bcc95358c3ce9ae61d16",
+      "registrationSha256": "85661160dd0f6a018bd0608b63f3b9810202fb09bdcaae4f4ea20a638cda76ba",
       "source": {
-        "commit": "14f1d27c5f2f44f2ccdefcbfa311e3dc47b92cf5",
-        "committedAt": "2026-12-29T13:14:39+08:00",
+        "commit": "3b04ddc72129a0f634f55563c4ede829b10932d6",
+        "committedAt": "2026-12-31T10:06:24+08:00",
         "official": false,
         "ownerId": "1680273",
         "path": "plugins/open-on-github",
@@ -1317,7 +1317,7 @@
         "url": "https://github.com/jaywcjlove/winc-open-on-github"
       },
       "status": "active",
-      "version": "1.3.1",
+      "version": "1.4.0",
       "winc": ">=0.4.0"
     },
     {
@@ -4893,8 +4893,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-31T01:49:55+00:00",
-  "registryCommit": "562df4861e35869b285fde87d85cea3b2c9474ba",
+  "publishedAt": "2026-12-31T02:57:46+00:00",
+  "registryCommit": "ce1f3255a568e07dd1730c456b3fa9f64768f65a",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
